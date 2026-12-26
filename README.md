@@ -4,6 +4,11 @@
 
 A zero-ad, 100% offline-ready real-time 3D open-world & 5-race game starring trillionaire **Sheru Bhai** (`$999.9T` / `₹99,99,000 CR`).
 
+## Play & Download (Free · Zero Ads · By Sai Likhit)
+- **Play Online Now (Phone or Laptop, zero install):** [https://sailikhith-star.github.io/sheru-bhai-royal-samrat/](https://sailikhith-star.github.io/sheru-bhai-royal-samrat/)
+- **Download Android APK (445 KB, Android 8.0–15, zero permissions):** [SheruBhai-RoyalSamrat.apk](https://sailikhith-star.github.io/sheru-bhai-royal-samrat/downloads/SheruBhai-RoyalSamrat.apk)
+- **Download Laptop Offline Game (776 KB, double-click anywhere):** [SheruBhai-RoyalSamrat.html](https://sailikhith-star.github.io/sheru-bhai-royal-samrat/downloads/SheruBhai-RoyalSamrat.html)
+
 ## Features
 - **Zero Ads & Zero Permissions** — no ad SDKs, no logins, no popups, plays offline on phone and laptop.
 - **All 5 Playable Races vs. AI:**
@@ -17,10 +22,6 @@ A zero-ad, 100% offline-ready real-time 3D open-world & 5-race game starring tri
 - **3D Garage Turntable:** inspect vehicles up close and swap metallic paint finishes.
 - **Golden Royal Phone:** summon rides, numeric cheat codes (`999`, `888`, `777`, `666`, `555`, `444`, `333`, `222`, `111`, `100`, `000`), Race Hub, Bank & Empire passive income, Selfie Camera & Fame Feed.
 - **Weather & Chase:** Sunny, Sunset, Rain, Night sky dome, Panther bodyguard convoy, and Police SUV chase.
-
-## Play & Download
-- **Play Online (Zero Install):** GitHub Pages — `https://sailikhith-star.github.io/sheru-bhai-royal-samrat/`
-- **Download Android APK & Laptop HTML:** See the [Releases](https://github.com/SAILIKHITH-star/sheru-bhai-royal-samrat/releases) tab.
 
 ### Build Locally
 ```bash
