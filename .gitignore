@@ -1,0 +1,8 @@
+node_modules/
+android/build/
+android/debug.keystore
+android/res/mipmap-*/
+*.idsig
+.DS_Store
+*.log
+.check-bundle.js
